@@ -5,19 +5,19 @@ class Agentbox < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/novibe-org/agentbox/releases/download/v0.5.0/agentbox-darwin-arm64"
-      sha256 "f4e4b5950af6b5ae529ab671403e9ca96b29fe3874492dc3ad9abe59aecd19c9"
+      url "https://github.com/novibe-org/agentbox/releases/download/v0.6.0/agentbox-darwin-arm64"
+      sha256 "d627466f7fd729561cc19dadcdf0b6dd337b608a94a57c1486211a057dea073a"
     end
     on_intel do
-      url "https://github.com/novibe-org/agentbox/releases/download/v0.5.0/agentbox-darwin-x64"
-      sha256 "b553c6dd5b7813f048dfceb6b71b43d77da0adb7200c3b3fdb030c3db229211b"
+      url "https://github.com/novibe-org/agentbox/releases/download/v0.6.0/agentbox-darwin-x64"
+      sha256 "ba42ed31d51669622f77d17c3d078a5ba6c940c06bc2f99e41582ec6b37036da"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/novibe-org/agentbox/releases/download/v0.5.0/agentbox-linux-x64"
-      sha256 "3631792e12743d102b188762e6ea62957465ba769525e1e7806a98bf5d70f2b5"
+      url "https://github.com/novibe-org/agentbox/releases/download/v0.6.0/agentbox-linux-x64"
+      sha256 "943318a26fd59b04b3c4024ed932543a5c0cdfbc6f3a91b0af29574b2e86f20d"
     end
   end
 
